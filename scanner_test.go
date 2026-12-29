@@ -58,7 +58,7 @@ func TestNextTagFound(t *testing.T) {
 		}
 
 		if s.Next() {
-			t.Errorf(`got another tag for %q, wanted no tag`, ex)
+			t.Errorf(`got another tag for %q, wanted no tag`, ex.input)
 		}
 
 	}
